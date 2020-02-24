@@ -7,7 +7,7 @@
 |git&nbsp;clone&nbsp;https://github.com/YOURID/qucs qucsFeature|clone your fork on your computer|
 |git remote -v| origin ...github.com/YOURID/qucs (fetch)<br>origin ...github.com/YOURID/qucs (push)|
 |git remote add upstream https://github.com/Qucs/qucs.git| |
-|git remote -v| origin ...github.com/YOURID/qucs (fetch)<br>origin ...github.com/YOURID/qucs (push)<br>upstream ...github.com/Qucs/qucs (push)<br>upstream ...github.com/Qucs/qucs (push)|
+|git remote -v| origin ...github.com/YOURID/qucs (fetch)<br>origin ...github.com/YOURID/qucs (push)<br>upstream ...github.com/Qucs/qucs (fetch)<br>upstream ...github.com/Qucs/qucs (push)|
 | | |
 | | |
 | | |
