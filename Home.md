@@ -18,7 +18,7 @@
 |git add . | |
 |git commit -m 'comment' | |
 |git push -u origin myFeatureBranch| first time, later only push |
-|git status |# On branch master<br>nothing to commit, working directory clean |
+|git status |# On branch myFeatureBranch<br>nothing to commit, working directory clean |
 | | |
 | | |
 | | |
