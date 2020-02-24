@@ -14,9 +14,9 @@
 | |Make changes on your local files, add or remove files. |
 |git diff | |
 |git status |see which files have been changed|
-| | |
-| | |
-| | |
+|git add . | |
+|git commit -m 'comment' | |
+|git push -u origin | |
 | | |
 | | |
 | | |
