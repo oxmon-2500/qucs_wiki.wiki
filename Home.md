@@ -5,7 +5,7 @@
 |![fork](https://github.com/oxmon-2500/qucs_wiki/wiki/images/fork2.png) | press the Fork button to create your fork|
 |open terminal | |
 |git&nbsp;clone&nbsp;https://github.com/YOURID/qucs qucsFeature|clone your fork on your computer|
-|** **| |
+|git remote -v| |
 | | |
 | | |
 | | |
