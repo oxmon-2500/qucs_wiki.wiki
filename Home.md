@@ -8,9 +8,9 @@
 |<span class='shelf'>open terminal</span> | |
 |```git clone https://github.com/YOURID/qucs qucsMyFeature```|clone your fork on your computer|
 |```cd qucsMyFeature```| change into just created directory|
-|```git remote -v```|origin ...github.com/YOURID/qucs (fetch)<br>origin ...github.com/**YOURID**/qucs (push)|
-|```git remote add upstream https://github.com/Qucs/qucs.git```| |
-|```git remote -v```| origin ...github.com/YOURID/qucs (fetch)<br>origin ...github.com/YOURID/qucs (push)<br>upstream ...github.com/Qucs/qucs (fetch)<br>upstream ...github.com/Qucs/qucs (push)|
+|```git remote -v```|origin ...github.com/**YOURID**/qucs (fetch)<br>origin ...github.com/**YOURID**/qucs (push)|
+|```git remote add upstream https://github.com/**Qucs**/qucs.git```| |
+|```git remote -v```| origin ...github.com/**YOURID**/qucs (fetch)<br>origin ...github.com/**YOURID**/qucs (push)<br>upstream ...github.com/**Qucs**/qucs (fetch)<br>upstream ...github.com/**Qucs**/qucs (push)|
 |```git checkout -b myFeatureBranch```|Create a new branch for your changes|
 | |Make changes on your local files, add or remove files. |
 |```git diff```| |
