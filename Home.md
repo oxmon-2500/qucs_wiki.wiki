@@ -1,6 +1,6 @@
 ### workflow concise
 
-<div class="someclass">someclass</div>
+<span class="someclass">someclass</span>
 |Action | Description |
 |--- |--- |
 |https://github.com/Qucs/qucs| log into your GitHub account and browse to the Qucs repository |
