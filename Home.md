@@ -16,8 +16,8 @@
 |git status |see which files have been changed|
 |git add . | |
 |git commit -m 'comment' | |
-|git push -u origin | |
-| | |
+|git push -u origin myFeatureBranch| |
+|git status |# On branch master<br>nothing to commit, working directory clean |
 | | |
 | | |
 | | |
