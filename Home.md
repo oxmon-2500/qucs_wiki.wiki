@@ -11,7 +11,7 @@
 |git remote add upstream https://github.com/Qucs/qucs.git| |
 |git remote -v| origin ...github.com/YOURID/qucs (fetch)<br>origin ...github.com/YOURID/qucs (push)<br>upstream ...github.com/Qucs/qucs (fetch)<br>upstream ...github.com/Qucs/qucs (push)|
 |git checkout -b myFeatureBranch |Create a new branch for your changes|
-| |Make changes on your local copy Edit a file, add or remove files. |
+| |Make changes on your local files, add or remove files. |
 |git diff | |
 |git status |see which files have been changed|
 | | |
