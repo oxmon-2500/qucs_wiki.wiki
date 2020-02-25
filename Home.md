@@ -1,6 +1,6 @@
 ### workflow concise
 
-<span class="someclass">someclass</span><!-- comment222 -->
+<span class="class_01">initialization</span><!-- comment222 -->
 |Action | Description |
 |--- |--- |
 |https://github.com/Qucs/qucs| log into your GitHub account and browse to the Qucs repository |
@@ -11,9 +11,14 @@
 |```git remote -v```|origin ...github.com/**YOURID**/qucs (fetch)<br>origin ...github.com/**YOURID**/qucs (push)|
 |```git remote add upstream https://github.com/Qucs/qucs.git```| |
 |```git remote -v```| origin ...github.com/**YOURID**/qucs (fetch)<br>origin ...github.com/**YOURID**/qucs (push)<br>upstream ...github.com/**Qucs**/qucs (fetch)<br>upstream ...github.com/**Qucs**/qucs (push)|
+|```git push --set-origin origin| every next pull and pop with no need specify origin|
 |```git checkout -b myFeatureBranch```|Create a new branch for your changes|
 |```git branch```|&nbsp;&nbsp;develop<br>* myFeatureBranch|
 |```./configure --prefix=~/local/qucs --disable-doc && make && make install```| compile sources|
+
+<span class="class_01">making changes</span><!-- comment333 -->
+|Action | Description |
+|--- |--- |
 |```myEditor && git diff --color```|Make changes on your local files, add or remove files and show differences |
 |```git status```|see which files have been changed|
 |```git pull upstream/develop```| get the latest updates from develop|
