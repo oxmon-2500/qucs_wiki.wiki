@@ -1,4 +1,4 @@
-### workflow concise
+### workflow concise {#custom-id}
 
 <span class="class_01">##initialization</span><!-- comment222 -->
 |Action | Description |
@@ -18,7 +18,7 @@
 |```./configure --prefix=~/local/qucs --disable-doc && make && make install```| compile sources|
 
 <!--https://stackoverflow.com/questions/21756614/difference-between-git-merge-origin-master-and-git-pull-->
-<span class="class_01">###making changes</span>
+<span class="class_01">### making changes{#custom-id}</span>
 |Action | Description |
 |--- |--- |
 |```myEditor && git diff --color```|Make changes on your local files, add or remove files and show differences |
@@ -30,7 +30,7 @@
 |```git status```|# On branch myFeatureBranch<br>nothing to commit, working directory clean |
 
 <!--https://github.com/edx/edx-platform/wiki/How-to-Rebase-a-Pull-Request-->
-<span class="class_01">###making Pull Request</span>
+<span class="class_01">### making Pull Request {#custom-id}</span>
 |Action | Description |
 |--- |--- |
 | ```git rebase -i ${git merge-base my-branch edx/master}```| |
