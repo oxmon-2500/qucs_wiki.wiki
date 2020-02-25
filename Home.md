@@ -17,16 +17,22 @@
 |```git branch```|&nbsp;&nbsp;develop<br>* myFeatureBranch|
 |```./configure --prefix=~/local/qucs --disable-doc && make && make install```| compile sources|
 
-<span class="class_01">##making changes</span><!-- comment333 -->
+<!--https://stackoverflow.com/questions/21756614/difference-between-git-merge-origin-master-and-git-pull-->
+<span class="class_01">###making changes</span>
 |Action | Description |
 |--- |--- |
 |```myEditor && git diff --color```|Make changes on your local files, add or remove files and show differences |
 |```git status```|see which files have been changed|
-|```git pull origin develop```| get the latest updates from remote develop<br>git fetch & git merge|
+|```git pull origin develop```| get the latest updates from remote develop<br>= git fetch -p & git merge|
 |```git add .```| |
 |```git commit -m 'comment'```| |
 |```git push -u origin myFeatureBranch```| first time, later only ```git push``` |
 |```git status```|# On branch myFeatureBranch<br>nothing to commit, working directory clean |
-| | |
+
+<!--https://github.com/edx/edx-platform/wiki/How-to-Rebase-a-Pull-Request-->
+<span class="class_01">###making Pull Request</span>
+|Action | Description |
+|--- |--- |
+| ```git rebase -i ${git merge-base my-branch edx/master}```| |
 | | |
 | | |
