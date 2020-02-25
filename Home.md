@@ -1,9 +1,10 @@
 ### workflow concise
 
-##<span class="class_01">initialization</span><!-- comment222 -->
+<span class="class_01">##initialization</span><!-- comment222 -->
 |Action | Description |
 |--- |--- |
-|log into your GitHub account and browse to the Qucs repository| https://github.com/Qucs/qucs |
+| Browser | |
+|https://github.com/Qucs/qucs| log into your GitHub account and browse to the Qucs repository |
 |![fork](https://github.com/oxmon-2500/qucs_wiki/wiki/images/fork2.png) | press the Fork button to create your fork|
 |<span class='shelf'>open terminal</span> | |
 |```git clone https://github.com/YOURID/qucs qucsMyFeature```|clone your fork on your computer|
@@ -16,7 +17,7 @@
 |```git branch```|&nbsp;&nbsp;develop<br>* myFeatureBranch|
 |```./configure --prefix=~/local/qucs --disable-doc && make && make install```| compile sources|
 
-##<span class="class_01">making changes</span><!-- comment333 -->
+<span class="class_01">##making changes</span><!-- comment333 -->
 |Action | Description |
 |--- |--- |
 |```myEditor && git diff --color```|Make changes on your local files, add or remove files and show differences |
