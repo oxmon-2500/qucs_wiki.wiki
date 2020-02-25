@@ -14,8 +14,7 @@
 |```git checkout -b myFeatureBranch```|Create a new branch for your changes|
 |```git branch```|&nbsp;&nbsp;develop<br>* myFeatureBranch|
 |```./configure --prefix=~/local/qucs --disable-doc && make && make install```| compile sources|
-| |Make changes on your local files, add or remove files. |
-|```git diff```| |
+|```git diff --color```|Make changes on your local files, add or remove files and show differences |
 |```git status```|see which files have been changed|
 |```git pull upstream/develop```| get the latest updates from develop|
 |```git add .```| |
