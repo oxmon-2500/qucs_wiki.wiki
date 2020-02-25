@@ -1,6 +1,6 @@
 ### workflow concise
 
-<span class="someclass">someclass</span>
+<span class="someclass">someclass</span><!-- comment -->
 |Action | Description |
 |--- |--- |
 |https://github.com/Qucs/qucs| log into your GitHub account and browse to the Qucs repository |
@@ -14,7 +14,7 @@
 |```git checkout -b myFeatureBranch```|Create a new branch for your changes|
 |```git branch```|&nbsp;&nbsp;develop<br>* myFeatureBranch|
 |```./configure --prefix=~/local/qucs --disable-doc && make && make install```| compile sources|
-|```git diff --color```|Make changes on your local files, add or remove files and show differences |
+|```myEditor && git diff --color```|Make changes on your local files, add or remove files and show differences |
 |```git status```|see which files have been changed|
 |```git pull upstream/develop```| get the latest updates from develop|
 |```git add .```| |
