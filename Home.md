@@ -1,10 +1,10 @@
-### workflow concise {#custom-id}
+### workflow concise
 
 <span class="class_01">##initialization</span><!-- comment222 -->
 |Action | Description |
 |--- |--- |
 | ------open browser------ | |
-|https://github.com/YOURID/<br>https://github.com/Qucs/qucs| log into your GitHub account and browse to the Qucs repository |
+|`https://github.com/YOURID/`<br>`https://github.com/Qucs/qucs`| log into your GitHub account and browse to the Qucs repository |
 |![fork](https://github.com/oxmon-2500/qucs_wiki/wiki/images/fork2.png) | press the Fork button to create your fork|
 |<span id='id_01'>------open terminal------</span> | |
 |```git clone https://github.com/YOURID/qucs qucsMyFeature```|clone your fork on your computer|
