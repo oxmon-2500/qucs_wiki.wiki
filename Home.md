@@ -42,14 +42,14 @@
 |    | syncing master after a release  |
 |```cd qucsMyFeature```|Change the current working directory to your local project|
 |```git status```|   |
-|```git remote -v```|origin ...github.com/**YOURID**/qucs<br>upstream ...github.com/**Qucs**/qucs|
-|```git fetch upstream```|Fetch the branches and their respective commits from the upstream repository|
+|```git remote -v```|origin ...github.com/**YOURID**/qucs...<br>upstream ...github.com/**Qucs**/qucs...|
+|```git fetch upstream```|Fetch the branches and their respective commits<br>from the upstream repository|
 |```git checkout master```| Check out your fork's local master branch. |
-|```git merge upstream/master```|Merge the changes from upstream/master into your local master branch|
+|```git merge upstream/master```|Merge the changes from upstream/master into<br>your local master branch|
 |```git push -u origin master```| |
 |    | syncing develop  |
-|```git fetch upstream```|Fetch the branches and their respective commits from the upstream repository|
+|```git fetch upstream```|Fetch the branches and their respective commits<br>from the upstream repository|
 |```git checkout develop```| Check out your fork's local develop branch. |
-|```git merge upstream/develop```|Merge the changes from upstream/develop into your local develop branch|
+|```git merge upstream/develop```|Merge the changes from upstream/develop into<br>your local develop branch|
 |```git push -u origin develop```| |
 
