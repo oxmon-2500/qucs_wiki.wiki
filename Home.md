@@ -7,8 +7,8 @@
 |`https://github.com/YOURID/`<br>`https://github.com/Qucs/qucs`| log into your GitHub account<br>and browse to the Qucs repository |
 |![fork](images/fork.png) | press the Fork button to create your fork|
 |**open terminal**&nbsp;&nbsp; ![terminal](images/terminal.png) | |
-|```git clone https://github.com/YOURID/qucsDevel```|clone your fork on your computer|
-|```cd qucsDevel```| change into just created directory|
+|```git clone https://github.com/YOURID/qucs```|clone your fork on your computer|
+|```cd qucs```| change into just created directory|
 |```git remote -v```|origin ...github.com/**YOURID**/qucs       |
 |```git remote add upstream https://github.com/Qucs/qucs.git```| |
 |```git remote -v```| origin ...github.com/**YOURID**/qucs<br>upstream ...github.com/**Qucs**/qucs|
@@ -40,7 +40,7 @@
 |Action | Description |
 |--- |--- |
 |    |**syncing master after a release**|
-|```cd qucsDevel```|Change the current working directory to your local project|
+|```cd qucs```|Change the current working directory to your local project|
 |```git status```|   |
 |```git remote -v```|origin ...github.com/**YOURID**/qucs...<br>upstream ...github.com/**Qucs**/qucs...|
 |```git fetch upstream```|Fetch the branches and their respective commits<br>from the upstream repository|
