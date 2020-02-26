@@ -1,4 +1,4 @@
-## workflow concise
+## workflow concise <!--https://www.markdownguide.org/extended-syntax-->
 
 ### Initialization<!-- comment222 -->
 |Action | Description |
@@ -33,8 +33,8 @@
 ### Publish your changes
 |Action | Description |
 |--- |--- |
-|git push -u origin myFeatureBranch|Push your branch to your remote repository (fork)|
-| ```git rebase -i ${git merge-base my-branch edx/master}```| |
+|```git push -u origin myFeatureBranch```|Push your branch to your remote repository (fork)|
+|```git rebase -i ${git merge-base my-branch edx/master}```| |
 |**open browser**&nbsp;&nbsp;  |![browser](images/browsers.png) |
 
 <!--https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/syncing-a-fork-->
