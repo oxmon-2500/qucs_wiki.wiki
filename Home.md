@@ -3,13 +3,13 @@
 <span class="class_01">##initialization</span><!-- comment222 -->
 |Action | Description |
 |---    |---          |
-| open browser ![browser](images/qucs_browser_05.png) | |
+| open browser ![browser](images/browsers.png) | |
 |`https://github.com/YOURID/`<br>`https://github.com/Qucs/qucs`| log into your GitHub account and browse to the Qucs repository |
 |![fork](images/fork2.png) | press the Fork button to create your fork|
-| open terminal ![terminal](images/qucs_browser_05.png) | |
+| open terminal ![terminal](images/terminal.png) | |
 |```git clone https://github.com/YOURID/qucs qucsMyFeature```|clone your fork on your computer|
 |```cd qucsMyFeature```| change into just created directory|
-|```git remote -v```|origin ...github.com/**YOURID**/qucs|
+|```git remote -v```|origin ...github.com/**YOURID**/qucs       |
 |```git remote add upstream https://github.com/Qucs/qucs.git```| |
 |```git remote -v```| origin ...github.com/**YOURID**/qucs<br>upstream ...github.com/**Qucs**/qucs|
 |```git push --set-origin origin```| every next pull and pop with no need for specify origin|
