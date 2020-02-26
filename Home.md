@@ -4,7 +4,7 @@
 |Action | Description |
 |---    |---          |
 | open browser ![browser](images/browsers.png) | |
-|`https://github.com/YOURID/`<br>`https://github.com/Qucs/qucs`| log into your GitHub account and browse to the Qucs repository |
+|`https://github.com/YOURID/`<br>`https://github.com/Qucs/qucs`| log into your GitHub account<br>and browse to the Qucs repository |
 |![fork](images/fork.png) | press the Fork button to create your fork|
 | open terminal ![terminal](images/terminal.png) | |
 |```git clone https://github.com/YOURID/qucs qucsMyFeature```|clone your fork on your computer|
