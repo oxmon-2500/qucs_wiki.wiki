@@ -2,11 +2,11 @@
 
 <span class="class_01">##initialization</span><!-- comment222 -->
 |Action | Description |
-|--- |--- |
-|![browser](images/qucs_browser_05.png) ------open browser------ | |
+|---    |---          |
+| open browser ![browser](images/qucs_browser_05.png) | |
 |`https://github.com/YOURID/`<br>`https://github.com/Qucs/qucs`| log into your GitHub account and browse to the Qucs repository |
 |![fork](images/fork2.png) | press the Fork button to create your fork|
-|<span id='id_01'>------open terminal------</span> | |
+| open terminal | |
 |```git clone https://github.com/YOURID/qucs qucsMyFeature```|clone your fork on your computer|
 |```cd qucsMyFeature```| change into just created directory|
 |```git remote -v```|origin ...github.com/**YOURID**/qucs (fetch)<br>origin ...github.com/**YOURID**/qucs (push)|
