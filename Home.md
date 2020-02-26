@@ -5,7 +5,7 @@
 |---    |---          |
 | open browser ![browser](images/browsers.png) | |
 |`https://github.com/YOURID/`<br>`https://github.com/Qucs/qucs`| log into your GitHub account and browse to the Qucs repository |
-|![fork](images/fork2.png) | press the Fork button to create your fork|
+|![fork](images/fork.png) | press the Fork button to create your fork|
 | open terminal ![terminal](images/terminal.png) | |
 |```git clone https://github.com/YOURID/qucs qucsMyFeature```|clone your fork on your computer|
 |```cd qucsMyFeature```| change into just created directory|
@@ -35,8 +35,16 @@
 |--- |--- |
 | ```git rebase -i ${git merge-base my-branch edx/master}```| |
 | | |
+
+<!--https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/syncing-a-fork-->
+### Syncing a fork
+|Action | Description |
+|--- |--- |
+|```cd qucsMyFeature```|Change the current working directory to your local project|
+|```git status```|   |
+|```git remote -v```| |
+|```git fetch upstream```|Fetch the branches and their respective commits from the upstream repository|
+|```git checkout master```| Check out your fork's local master branch. |
+|```git merge upstream/master```|Merge the changes from upstream/master into your local master branch|
 | | |
 
- **[p.html](https://github.com/oxmon-2500/qucs_wiki/wiki/qucs/p.html)**
-
- **[_gallery01.md](_gallery01.md)**
