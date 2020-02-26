@@ -30,10 +30,12 @@
 |```git status```|# On branch **myFeatureBranch**<br>nothing to commit, working directory clean |
 
 <!--https://github.com/edx/edx-platform/wiki/How-to-Rebase-a-Pull-Request-->
-### Pull Request
+### Publish your changes
 |Action | Description |
 |--- |--- |
+|git push -u origin myFeatureBranch|Push your branch to your remote repository (fork)|
 | ```git rebase -i ${git merge-base my-branch edx/master}```| |
+|**open browser**&nbsp;&nbsp;  |![browser](images/browsers.png) |
 
 <!--https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/syncing-a-fork-->
 ### Syncing a fork
