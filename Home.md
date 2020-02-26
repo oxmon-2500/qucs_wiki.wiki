@@ -4,7 +4,7 @@
 |Action | Description |
 |---    |---          |
 |**open browser**&nbsp;&nbsp;  |![browser](images/browsers.png) |
-|`https://github.com/YOURID/`<br>`https://github.com/Qucs/qucs`| log into your GitHub account<br>and browse to the Qucs repository |
+|`https://github.com/YOURID/`<br>`https://github.com/Qucs/qucs`| log into your GitHub account<br>browse to the Qucs repository |
 |![fork](images/fork.png) | press the Fork button to create your fork|
 |**open terminal**&nbsp;&nbsp;  |![terminal](images/terminal.png) |
 |```git clone https://github.com/YOURID/qucs```|clone your fork on your computer|
@@ -24,7 +24,7 @@
 |```myEditor && git diff --color```|Make changes on your local files,<br>add or remove files and show differences |
 |```git status```|see which files have been changed|
 |```git pull origin develop```| get the latest updates from remote develop<br>= git fetch -p && git merge|
-|```git add .```| |
+|```git add --all .```| or add only some files |
 |```git commit -m 'comment'```| |
 |```git push -u origin myFeatureBranch```| first time, later only ```git push``` |
 |```git status```|# On branch **myFeatureBranch**<br>nothing to commit, working directory clean |
