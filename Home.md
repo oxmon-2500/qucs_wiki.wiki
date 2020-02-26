@@ -21,7 +21,7 @@
 <span class="class_01">### making changes{#custom-id}</span>
 |Action | Description |
 |--- |--- |
-|```myEditor && git diff --color```|Make changes on your local files, add or remove files and show differences |
+|```myEditor && git diff --color```|Make changes on your local files,<br>add or remove files and show differences |
 |```git status```|see which files have been changed|
 |```git pull origin develop```| get the latest updates from remote develop<br>= git fetch -p && git merge|
 |```git add .```| |
