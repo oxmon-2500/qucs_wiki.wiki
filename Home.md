@@ -34,17 +34,22 @@
 |Action | Description |
 |--- |--- |
 | ```git rebase -i ${git merge-base my-branch edx/master}```| |
-| | |
 
 <!--https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/syncing-a-fork-->
 ### Syncing a fork
 |Action | Description |
 |--- |--- |
+|    | syncing master after a release  |
 |```cd qucsMyFeature```|Change the current working directory to your local project|
 |```git status```|   |
-|```git remote -v```| |
+|```git remote -v```|origin ...github.com/**YOURID**/qucs<br>upstream ...github.com/**Qucs**/qucs|
 |```git fetch upstream```|Fetch the branches and their respective commits from the upstream repository|
 |```git checkout master```| Check out your fork's local master branch. |
 |```git merge upstream/master```|Merge the changes from upstream/master into your local master branch|
-| | |
+|```git push -u origin master```| |
+|    | syncing develop  |
+|```git fetch upstream```|Fetch the branches and their respective commits from the upstream repository|
+|```git checkout develop```| Check out your fork's local develop branch. |
+|```git merge upstream/develop```|Merge the changes from upstream/develop into your local develop branch|
+|```git push -u origin develop```| |
 
