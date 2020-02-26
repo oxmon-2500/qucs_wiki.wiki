@@ -1,6 +1,6 @@
 ### workflow concise
 
-<span class="class_01">##initialization</span><!-- comment222 -->
+##Initialization<!-- comment222 -->
 |Action | Description |
 |---    |---          |
 |**open browser**&nbsp;&nbsp; ![browser](images/browsers.png) | |
@@ -18,7 +18,7 @@
 |```./configure --prefix=~/local/qucs --disable-doc && make && make install```| compile sources|
 
 <!--https://stackoverflow.com/questions/21756614/difference-between-git-merge-origin-master-and-git-pull-->
-<span class="class_01">### making changes{#custom-id}</span>
+## Make changes
 |Action | Description |
 |--- |--- |
 |```myEditor && git diff --color```|Make changes on your local files,<br>add or remove files and show differences |
@@ -30,13 +30,13 @@
 |```git status```|# On branch **myFeatureBranch**<br>nothing to commit, working directory clean |
 
 <!--https://github.com/edx/edx-platform/wiki/How-to-Rebase-a-Pull-Request-->
-<span class="class_01">### making Pull Request {#custom-id}</span>
+## Pull Request
 |Action | Description |
 |--- |--- |
 | ```git rebase -i ${git merge-base my-branch edx/master}```| |
 
 <!--https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/syncing-a-fork-->
-### Syncing a fork
+## Syncing a fork
 |Action | Description |
 |--- |--- |
 |    |**syncing master after a release**|
