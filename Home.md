@@ -28,7 +28,7 @@
 |```git push -u origin develop```| |
 |```git checkout myfeatureBranch```||
 |```git merge origin/develop```|Merge the changes from origin/develop into<br>your local branch|
-
+| |**Make changes**|
 |```myEditor && git diff --color```|Make changes on your local files,<br>add or remove files and show differences |
 |```git status```|see which files have been changed|
 |```git pull origin develop```| get the latest updates from remote develop<br>= git fetch -p && git merge|
@@ -36,7 +36,7 @@
 |```git commit -m 'comment'```| |
 |```git push -u origin myFeatureBranch```| first time, later only ```git push``` |
 |```git status```|# On branch **myFeatureBranch**<br>nothing to commit, working directory clean |
-||**Make changes**|
+
 <!--https://github.com/edx/edx-platform/wiki/How-to-Rebase-a-Pull-Request-->
 ### Publish your changes
 |Action | Description |
