@@ -41,6 +41,8 @@
 
 <!--https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/syncing-a-fork-->
 ### Syncing a fork
+|Action | Description |
+|--- |--- |
 |    |**syncing develop**|
 |```git status```|   |
 |```git remote -v```|origin ...github.com/**YOURID**/qucs...<br>upstream ...github.com/**Qucs**/qucs...|
@@ -48,9 +50,6 @@
 |```git checkout develop```| Check out your fork's local develop branch. |
 |```git merge upstream/develop```|Merge the changes from upstream/develop into<br>your local develop branch|
 |```git push -u origin develop```| |
-
-|Action | Description |
-|--- |--- |
 |    |**syncing master after a release**|
 |```git fetch upstream```|Fetch the branches and their respective commits<br>from the upstream repository|
 |```git checkout master```| Check out your fork's local master branch. |
