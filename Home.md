@@ -43,8 +43,8 @@
 |--- |--- |
 |```Br=$(git rev-parse --abbrev-ref HEAD)```|current branch name|
 |```git show-branch $(git merge-base $Br develop) HEAD```|show last commits|
-|```git push -u origin myFeatureBranch```|Push your branch to your remote repository (fork)|
-|```git rebase -i $(git merge-base myFeatureBranch myFeatureBranch/develop)```| |
+|```git push -u origin $Br```|Push your branch to your remote repository (fork)|
+|```git rebase -i $(git merge-base $Br develop)```| |
 |**open browser**&nbsp;&nbsp;  |![browser](images/browsers.png) |
 
 <!--https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/syncing-a-fork-->
