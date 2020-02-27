@@ -41,7 +41,7 @@
 ### Publish your changes
 |Action | Description |
 |--- |--- |
-|```git rev-parse --abbrev-ref HEAD```|show current branch name only|
+|```Br=$(git rev-parse --abbrev-ref HEAD)```|show current branch name only|
 |```git show-branch $(git merge-base myFeatureBranch myFeatureBranch/develop) HEAD```|show last commits|
 |```git push -u origin myFeatureBranch```|Push your branch to your remote repository (fork)|
 |```git rebase -i $(git merge-base myFeatureBranch myFeatureBranch/develop)```| |
