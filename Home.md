@@ -34,7 +34,7 @@
 |Action | Description |
 |--- |--- |
 |```git push -u origin myFeatureBranch```|Push your branch to your remote repository (fork)|
-|```git rebase -i ${git merge-base my-branch myFeatureBranch/develop}```| |
+|```git rebase -i $(git merge-base myFeatureBranch myFeatureBranch/develop)```| |
 |**open browser**&nbsp;&nbsp;  |![browser](images/browsers.png) |
 
 <!--https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/syncing-a-fork-->
