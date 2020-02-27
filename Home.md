@@ -21,6 +21,11 @@
 ### Make changes
 |Action | Description |
 |--- |--- |
+|  |**merge other branches from ustream**|
+|```git fetch upstream```|Fetch the branches and their respective commits<br>from the upstream repository|
+|```git checkout develop```| Check out your fork's local develop branch. |
+|```git merge upstream/develop```|Merge the changes from upstream/develop into<br>your local develop branch|
+|```git push -u origin develop```| |
 |```myEditor && git diff --color```|Make changes on your local files,<br>add or remove files and show differences |
 |```git status```|see which files have been changed|
 |```git pull origin develop```| get the latest updates from remote develop<br>= git fetch -p && git merge|
