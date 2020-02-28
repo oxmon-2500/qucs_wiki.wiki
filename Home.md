@@ -41,9 +41,7 @@
 ### Publish your changes
 |Action | Description |
 |--- |--- |
-|```git log --oneline --pretty="%h %ci %<(20,trunc) %an %s" --author=yourId```| |
-<!--|```Br=$(git rev-parse --abbrev-ref HEAD)```|current branch name|
-|```git show-branch $(git merge-base $Br develop) HEAD```|show last commits|-->
+|```git log --oneline --pretty="%h %ci %<(20,trunc) %an %s" --author=yourId```| |<!--|```Br=$(git rev-parse --abbrev-ref HEAD)```|current branch name||```git show-branch $(git merge-base $Br develop) HEAD```|show last commits|-->
 |```git rebase -i ```| use sha-1 of the first commit in the future branch |
 |```git pull```|merge the remote branch into yours |
 |```git push```|Push your branch to your remote repository (fork)|
