@@ -41,6 +41,7 @@
 ### Publish your changes
 |Action | Description |
 |--- |--- |
+|```git log --oneline --pretty="%h %ci %<(20,trunc) %an %s" --author=oxmon-250```| |
 |```Br=$(git rev-parse --abbrev-ref HEAD)```|current branch name|
 |```git show-branch $(git merge-base $Br develop) HEAD```|show last commits|
 |```git push -u origin $Br```|Push your branch to your remote repository (fork)|
