@@ -22,7 +22,7 @@
 ### Make changes
 |Action | Description |
 |--- |--- |
-|**merge other branches from upstream**||
+|**merge upstream/develop**||
 |```git fetch upstream```|Fetch the branches and their respective commits<br>from the upstream repository|
 |```git checkout develop```| Check out your fork's local develop branch. |
 |```git merge upstream/develop```|Merge the changes from upstream/develop into<br>your local develop branch|
