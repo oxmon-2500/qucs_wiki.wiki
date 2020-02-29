@@ -53,7 +53,6 @@
 |Action | Description |
 |--- |--- |
 |**syncing develop**||
-|```git status```|   |
 |```git remote -v```|origin ...github.com/**YOURID**/qucs...<br>upstream ...github.com/**Qucs**/qucs...|
 |```git fetch upstream```|Fetch the branches and their respective commits<br>from the upstream repository|
 |```git checkout develop```| Check out your fork's local develop branch. |
