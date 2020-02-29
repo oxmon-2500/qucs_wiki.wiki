@@ -26,8 +26,8 @@
 |```git fetch upstream```|Fetch the branches and their respective commits<br>from the upstream repository|
 |```git checkout develop```| Check out your fork's local develop branch. |
 |```git merge upstream/develop```|Merge the changes from upstream/develop into<br>your local develop branch|
-|```git push -u origin develop```| |
-|```git checkout myfeatureBranch```||
+|```git push -u origin develop```|bring up to date origin/develop|
+|```git checkout myfeatureBranch```|change to myfeatureBranch|
 |```git merge origin/develop```|Merge the changes from origin/develop into<br>your local branch|
 |**Make changes** ||
 |```myEditor && git diff --color```|Make changes on your local files,<br>add or remove files and show differences |
