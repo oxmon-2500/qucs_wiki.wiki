@@ -49,7 +49,7 @@
 |**open browser**&nbsp;&nbsp;  |![browser](images/browsers.png) |
 
 <!--https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/syncing-a-fork-->
-### Syncing a fork
+### Syncing the fork
 |Action | Description |
 |--- |--- |
 |    |**syncing develop**|
