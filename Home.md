@@ -12,6 +12,7 @@
 |```git remote -v```|origin ...github.com/**YOURID**/qucs       |
 |```git remote add upstream https://github.com/Qucs/qucs.git```|define upstream|
 |```git remote -v```| origin ...github.com/**YOURID**/qucs<br>upstream ...github.com/**Qucs**/qucs|
+|```git checkout develop```|contains the latest developments or unstable|
 |```git checkout -b myFeatureBranch```|create a new branch for your changes|
 |```git push --set-upstream origin myFeatureBranch```| every next pull and pop with no need for specify origin|
 |```git branch```|&nbsp;&nbsp;master<br>* myFeatureBranch|
