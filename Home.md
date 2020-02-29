@@ -44,6 +44,7 @@
 |--- |--- |
 |```git log --oneline --pretty="%h %ci %<(20,trunc) %an %s" --author=yourId```|show your commits|<!--|```Br=$(git rev-parse --abbrev-ref HEAD)```|current branch name||```git show-branch $(git merge-base $Br develop) HEAD```|show last commits|-->
 |```git rebase -i xxxxxx```| use commit hash of the first commit (latest by date) in the feature branch |
+|```git push -f```|Force-push to update pull request|
 |```git pull```|merge the remote branch into yours |
 |```git push```|Push your branch to your remote repository (fork)|
 |**open browser**&nbsp;&nbsp;  |![browser](images/browsers.png) |
