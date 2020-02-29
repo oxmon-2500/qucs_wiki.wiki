@@ -12,8 +12,8 @@
 |```git remote -v```|origin ...github.com/**YOURID**/qucs       |
 |```git remote add upstream https://github.com/Qucs/qucs.git```|define upstream|
 |```git remote -v```| origin ...github.com/**YOURID**/qucs<br>upstream ...github.com/**Qucs**/qucs|
-|```git push --set-upstream origin```| every next pull and pop with no need for specify origin|
 |```git checkout -b myFeatureBranch```|create a new branch for your changes|
+|```git push --set-upstream origin```| every next pull and pop with no need for specify origin|
 |```git branch```|&nbsp;&nbsp;master<br>* myFeatureBranch|
 |```./configure --prefix=~/local/qucs --disable-doc && make && make install```| compile sources|
 
