@@ -52,14 +52,14 @@
 ### Syncing the fork
 |Action | Description |
 |--- |--- |
-|    |**syncing develop**|
+|**syncing develop**||
 |```git status```|   |
 |```git remote -v```|origin ...github.com/**YOURID**/qucs...<br>upstream ...github.com/**Qucs**/qucs...|
 |```git fetch upstream```|Fetch the branches and their respective commits<br>from the upstream repository|
 |```git checkout develop```| Check out your fork's local develop branch. |
 |```git merge upstream/develop```|Merge the changes from upstream/develop into<br>your local develop branch|
 |```git push -u origin develop```|update origin/develop|
-|    |**syncing master after a release**|
+|**syncing master after a release**||
 |```git fetch upstream```|Fetch the branches and their respective commits<br>from the upstream repository|
 |```git checkout master```| Check out your fork's local master branch. |
 |```git merge upstream/master```|Merge the changes from upstream/master into<br>your local master branch|
