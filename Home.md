@@ -34,7 +34,7 @@
 |```git status```|see which files have been changed|
 |```git pull origin develop```| get the latest updates from remote develop<br>= git fetch -p && git merge|
 |```git add --all .```| or add only some files |
-|```git commit -m 'comment'```| |
+|```git commit -m 'comment'```|this comment will be shown while rebasing |
 |```git push -u origin myFeatureBranch```| first time, later only ```git push``` |
 |```git status```|# On branch **myFeatureBranch**<br>nothing to commit, working directory clean |
 
