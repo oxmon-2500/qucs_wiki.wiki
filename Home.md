@@ -44,6 +44,7 @@
 |--- |--- |
 |```git log --oneline --pretty="%h %ci %<(20,trunc) %an %s" --author=yourId```|show your commits|<!--|```Br=$(git rev-parse --abbrev-ref HEAD)```|current branch name||```git show-branch $(git merge-base $Br develop) HEAD```|show last commits|-->
 |```git rebase -i xxxxxx```| use last hash before the first commit (latest by date) in the feature branch. Resetting:<br>```git reset --hard origin/myFeatureBranch```|
+|```git diff myFeatureBranch origin/myFeatureBranch```|see changes|
 |```git push --force```|force-push to update pull request|
 |**open browser**&nbsp;&nbsp;  |![browser](images/browsers.png) |
 
