@@ -44,7 +44,7 @@
 |--- |--- |
 |```git log --oneline --pretty="%h %ci %<(20,trunc) %an %s" --author=yourId```|show your commits|<!--|```Br=$(git rev-parse --abbrev-ref HEAD)```|current branch name||```git show-branch $(git merge-base $Br develop) HEAD```|show last commits|-->
 |```git checkout develop```||
-|```git pull [origin] develop```|origin is the project remote|
+|```git pull origin develop```|origin is the project remote|
 |```git checkout myFeatureBranch```||
 |```git rebase develop```|put myFeatureBranch on top of develop|
 |```git checkout -b myFeatureBranch-cleanup```|new branch for cleanup operation|
