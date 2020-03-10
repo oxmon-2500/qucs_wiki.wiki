@@ -16,7 +16,7 @@
 |```git checkout -b myFeatureBranch```|create a new branch for your changes|
 |```git push --set-upstream origin myFeatureBranch```| every next pull and pop with no need for specify origin|
 |```git branch```|&nbsp;&nbsp;develop<br>&nbsp;&nbsp;master<br>* myFeatureBranch|
-|```./bootstrap<br>./configure --prefix=~/local/qucs --disable-doc && make && make install```| compile sources<br>CXXFLAGS=-g3 ./configure ... for debug flag|
+|```./bootstrap```<br>```./configure --prefix=~/local/qucs --disable-doc && make && make install```| compile sources<br>CXXFLAGS=-g3 ./configure ... for debug flag|
 
 <!--https://stackoverflow.com/questions/21756614/difference-between-git-merge-origin-master-and-git-pull-->
 ### Make changes
