@@ -72,3 +72,8 @@
 |```git merge upstream/master```or<br>```git rebase upstream/master```|Merge the changes from upstream/master into<br>your local master branch|
 |```git push -u origin master```|update origin/master|
 
+### GIT
+|Action | Description |
+|--- |--- |
+|```git push origin :myFeatureBranch```|delete remote branch|
+|```git branch -d myFeatureBranch```|delete local|
