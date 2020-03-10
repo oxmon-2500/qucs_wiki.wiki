@@ -42,7 +42,7 @@
 ### Publish your changes
 |Action | Description |
 |--- |--- |
-|```git log --oneline --pretty="%h %ci %<(20,trunc) %an %s" --author=yourId```|show your commits|<!--|```Br=$(git rev-parse --abbrev-ref HEAD)```|current branch name||```git show-branch $(git merge-base $Br develop) HEAD```|show last commits|-->
+|```git log --oneline --pretty="%h %ci %<(20,trunc) %an %s" -n 30```|show your commits|<!--|```Br=$(git rev-parse --abbrev-ref HEAD)```|current branch name||```git show-branch $(git merge-base $Br develop) HEAD```|show last commits|-->
 |```git checkout develop```||
 |```git pull origin develop```|origin is the project remote|
 |```git checkout myFeatureBranch```||
