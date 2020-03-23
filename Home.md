@@ -77,4 +77,4 @@
 |--- |--- |
 |```git push origin :myFeatureBranch```|delete remote branch|
 |```git branch -d myFeatureBranch```|delete local|
-|```git commit --amend<br>git push -f```|changing last commit message|
+|```git commit --amend```<br>```git push -f```|changing last commit message|
