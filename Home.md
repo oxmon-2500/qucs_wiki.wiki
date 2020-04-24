@@ -63,6 +63,7 @@
 |**syncing develop**||
 |```git remote -v```|origin ...github.com/**YOURID**/qucs...<br>upstream ...github.com/**Qucs**/qucs...|
 |```git fetch -p upstream```|Fetch the branches and their respective commits<br>from the upstream repository|
+|```git stash -u```| --include-untracked |
 |```git checkout develop```| Check out your fork's local develop branch. |
 |```git merge upstream/develop```or<br>```git rebase upstream/develop```|Merge the changes from upstream/develop into<br>your local develop branch|
 |```git push -u origin develop```|update origin/develop|
@@ -71,6 +72,7 @@
 |```git checkout master```| Check out your fork's local master branch. |
 |```git merge upstream/master```or<br>```git rebase upstream/master```|Merge the changes from upstream/master into<br>your local master branch|
 |```git push -u origin master```|update origin/master|
+|```git stash pop```| restore your files |
 
 ### GIT
 |Action | Description |
